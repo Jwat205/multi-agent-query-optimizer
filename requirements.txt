@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+psycopg2-binary
+networkx
+requests
+groq
+anthropic
+httpx
